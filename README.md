@@ -88,6 +88,14 @@ npm run preview
 
 ---
 
+## 🖼️ Ikon & Metadata
+
+Favicon, ikon perangkat, logo vektor, gambar Open Graph, manifest PWA, dan konfigurasi Windows disimpan di `public/` agar disajikan langsung dari root domain. Metadata SEO default dan structured data organisasi berada di `index.html`; `useSEO` memperbarui title, canonical, Open Graph, dan Twitter metadata sesuai halaman.
+
+Gambar berbagi default tersedia di `/og-image.png` dengan ukuran 1200×630. Pastikan canonical URL dan URL aset absolut tetap sesuai domain produksi saat domain berubah.
+
+---
+
 ## 📄 Lisensi & Hak Cipta
 
 © 2025 **Triforion Technology**. All rights reserved.

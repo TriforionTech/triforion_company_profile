@@ -40,7 +40,7 @@ export const Hero: React.FC = () => {
               className="inline-flex items-center gap-2 px-3 py-1.5 bg-primary-50 border border-primary-200 rounded-full mb-4"
             >
               <span className="w-2 h-2 bg-success rounded-full animate-pulse" />
-              <span className="text-xs font-medium text-primary-700">Menerima project baru</span>
+              <span className="text-xs font-medium text-primary-700">Partner digital untuk bisnis bertumbuh</span>
             </motion.div>
 
             <motion.h1
@@ -95,7 +95,7 @@ export const Hero: React.FC = () => {
               <div className="relative bg-white rounded-2xl border border-border shadow-2xl shadow-primary-900/5 p-6 overflow-hidden">
                 <div className="absolute inset-0 flex items-center justify-center pointer-events-none select-none z-0">
                   <img
-                    src="https://i.ibb.co.com/FkN6ssgh/logo.webp"
+                    src="/logo.svg"
                     alt=""
                     aria-hidden="true"
                     loading="lazy"

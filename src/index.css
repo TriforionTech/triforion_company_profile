@@ -1,34 +1,34 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary-50: #EDF5FD;
-  --color-primary-100: #D9EAFC;
-  --color-primary-200: #B2D5FA;
-  --color-primary-300: #77B5F8;
-  --color-primary-400: #3491F4;
-  --color-primary-500: #0668D0;
-  --color-primary-600: #0659B2;
-  --color-primary-700: #054A94;
-  --color-primary-800: #053971;
-  --color-primary-900: #04284E;
+  --color-primary-50: #F6F7FF;
+  --color-primary-100: #E6E9FE;
+  --color-primary-200: #C9D1FF;
+  --color-primary-300: #A5B3FE;
+  --color-primary-400: #7C8EFE;
+  --color-primary-500: #5360FA;
+  --color-primary-600: #4351D5;
+  --color-primary-700: #3442B1;
+  --color-primary-800: #26338F;
+  --color-primary-900: #19256E;
 
-  --color-cta: #FFC62E;
-  --color-cta-hover: #F0B410;
-  --color-cta-text: #0F1B2D;
+  --color-cta: #C5F52F;
+  --color-cta-hover: #A1D62A;
+  --color-cta-text: #0F121B;
 
-  --color-surface: #F4F7FB;
-  --color-border: #E3E8EF;
+  --color-surface: #F8FAFE;
+  --color-border: #E2E4EB;
 
-  --color-text-primary: #0F1B2D;
-  --color-text-secondary: #4B5B70;
-  --color-text-muted: #6B7A8F;
+  --color-text-primary: #161923;
+  --color-text-secondary: #41454F;
+  --color-text-muted: #5A5D67;
 
-  --color-footer-bg: #0B1A2E;
-  --color-footer-text: #9FB0C6;
+  --color-footer-bg: #0F121B;
+  --color-footer-text: #A1A4AD;
 
-  --color-success: #1F9D5B;
-  --color-warning: #F5A623;
-  --color-danger: #D93F3F;
+  --color-success: #028646;
+  --color-warning: #CA860B;
+  --color-danger: #BF3A3F;
 
   --font-sans: 'Onest', system-ui, -apple-system, sans-serif;
   --font-display: 'Onest', system-ui, -apple-system, sans-serif;

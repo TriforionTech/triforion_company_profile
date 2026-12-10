@@ -97,6 +97,14 @@ export const Portfolio: React.FC = () => {
       url: 'https://anmediagroub.com/',
     },
     {
+      title: 'ZIOGOLD',
+      category: 'Trading & Komunitas',
+      desc: 'Website komunitas trading XAUUSD yang mengintegrasikan profil brand, edukasi Metode H1, analisis market, akses komunitas Telegram Global dan VIP, serta berbagai kanal media sosial ZIOGOLD.',
+      color: 'from-slate-800 to-indigo-950',
+      metrics: 'Komunitas trading',
+      image: 'https://i.ibb.co.com/JFzKxnHn/screencapture-ziogold-2026-12-10-07-29-23.webp',
+    },
+    {
       title: 'PKK Awang Bangkal Barat',
       category: 'Organisasi',
       desc: 'Website profil resmi Tim Penggerak PKK Desa dengan struktur kepengurusan interaktif, program kerja, publikasi berita, dan etalase produk UMKM.',

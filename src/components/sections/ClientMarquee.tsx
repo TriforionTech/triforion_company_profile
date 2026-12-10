@@ -30,6 +30,7 @@ export const ClientMarquee: React.FC = () => {
   const clients = [
     'Bloomorist',
     'Anmedia Group',
+    'ZIOGOLD',
     'PKK Awang Bangkal Barat',
     'Twentynine Cleaning Shoes',
     'Hot Plate PAK MINTO',

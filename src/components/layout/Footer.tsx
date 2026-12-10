@@ -47,7 +47,7 @@ export const Footer: React.FC = () => {
                 className="inline-flex items-center gap-2.5 mb-3 group cursor-pointer"
               >
                 <img
-                  src="https://i.ibb.co.com/FkN6ssgh/logo.webp"
+                  src="/logo.svg"
                   alt="Triforion Technology"
                   width={36}
                   height={36}

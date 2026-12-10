@@ -10,11 +10,11 @@ interface SEOProps {
   schema?: Record<string, unknown>
 }
 
-const DEFAULT_TITLE = 'Triforion Technology'
+const DEFAULT_TITLE = 'Triforion Technology | Website & Solusi Digital Bisnis'
 const DEFAULT_DESC =
-  'Triforion Technology | Software house penyedia pengembangan website profesional, aplikasi web custom, dan solusi digital untuk UMKM hingga enterprise.'
-const DEFAULT_IMAGE = 'https://i.ibb.co.com/FkN6ssgh/logo.webp'
+  'Triforion Technology membantu bisnis tumbuh melalui website profesional, aplikasi web custom, e-commerce, dan solusi digital untuk UMKM hingga perusahaan.'
 export const BASE_URL = 'https://triforiontech.pages.dev'
+const DEFAULT_IMAGE = `${BASE_URL}/og-image.png`
 
 export function useSEO({
   title,
@@ -49,7 +49,7 @@ export function useSEO({
     )
 
     const cleanPath = canonicalPath ? (canonicalPath.startsWith('/') ? canonicalPath : `/${canonicalPath}`) : ''
-    const fullCanonical = `${BASE_URL}${cleanPath}` || `${BASE_URL}/`
+    const fullCanonical = `${BASE_URL}${cleanPath || '/'}`
     let canonicalEl = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null
     if (!canonicalEl) {
       canonicalEl = document.createElement('link')
@@ -62,6 +62,11 @@ export function useSEO({
     setMeta('property', 'og:description', description)
     setMeta('property', 'og:url', fullCanonical)
     setMeta('property', 'og:image', image)
+    setMeta(
+      'property',
+      'og:image:alt',
+      image === DEFAULT_IMAGE ? 'Logo Triforion Technology' : formattedTitle
+    )
     setMeta('property', 'og:type', type)
     setMeta('property', 'og:site_name', 'Triforion Technology')
     setMeta('property', 'og:locale', 'id_ID')
@@ -69,6 +74,7 @@ export function useSEO({
     setMeta('name', 'twitter:card', 'summary_large_image')
     setMeta('name', 'twitter:title', formattedTitle)
     setMeta('name', 'twitter:description', description)
+    setMeta('name', 'twitter:url', fullCanonical)
     setMeta('name', 'twitter:image', image)
 
     let scriptEl = document.querySelector('script[data-dynamic-seo]') as HTMLScriptElement | null

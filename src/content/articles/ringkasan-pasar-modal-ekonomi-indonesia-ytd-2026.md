@@ -8,7 +8,7 @@ readTime: 8 menit baca
 image: https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1200&h=675&fit=crop&q=80
 author: Tim Riset Triforion
 authorRole: Market Analysis
-featured: true
+featured: false
 ---
 
 Pasar modal Indonesia kembali memasuki fase pengujian ketahanan pada paruh kedua tahun 2026. Pergerakan Indeks Harga Saham Gabungan mengalami peningkatan volatilitas yang cukup tajam, terutama dipicu oleh kombinasi sentimen eksternal dan kekhawatiran pelaku pasar terhadap penataan ulang klasifikasi indeks global.

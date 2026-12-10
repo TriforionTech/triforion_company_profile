@@ -27,7 +27,7 @@ export const ArticlePage: React.FC = () => {
           name: 'Triforion Technology',
           logo: {
             '@type': 'ImageObject',
-            url: 'https://i.ibb.co.com/FkN6ssgh/logo.webp',
+            url: 'https://triforiontech.pages.dev/android-chrome-512x512.png',
           },
         },
         mainEntityOfPage: {

@@ -65,14 +65,14 @@ export const Navbar: React.FC = () => {
       transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'bg-white/90 backdrop-blur-xl shadow-[0_1px_3px_rgba(0,0,0,0.05)] border-b border-border'
+          ? 'bg-white/95 backdrop-blur-xl shadow-[0_6px_20px_-6px_rgba(83,96,250,0.18)] border-b border-border'
           : 'bg-transparent'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-14 sm:h-16 lg:h-[72px]">
         <Link to="/" onClick={handleHomeClick} className="flex items-center gap-2 group">
           <img
-            src="https://i.ibb.co.com/FkN6ssgh/logo.webp"
+            src="/logo.svg"
             alt="Triforion Technology"
             width={36}
             height={36}
@@ -113,7 +113,7 @@ export const Navbar: React.FC = () => {
         <div className="hidden lg:flex items-center gap-4">
           <button
             onClick={() => scrollToSection('kontak')}
-            className="inline-flex items-center gap-2 px-5 py-2.5 bg-cta text-cta-text text-sm font-semibold rounded-lg hover:bg-cta-hover transition-all duration-200 shadow-[0_2px_8px_rgba(255,198,46,0.3)] hover:shadow-[0_4px_16px_rgba(255,198,46,0.4)] hover:-translate-y-0.5 cursor-pointer border-none"
+            className="inline-flex items-center gap-2 px-5 py-2.5 bg-primary-500 text-white text-sm font-semibold rounded-lg hover:bg-primary-600 transition-all duration-200 shadow-[0_6px_20px_-6px_rgba(83,96,250,0.28)] hover:shadow-[0_10px_24px_-8px_rgba(83,96,250,0.32)] hover:-translate-y-0.5 cursor-pointer border-none"
           >
             Konsultasi Gratis
             <ArrowRight className="w-4 h-4" />
@@ -136,7 +136,7 @@ export const Navbar: React.FC = () => {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.2 }}
-            className="lg:hidden bg-white border-b border-border overflow-hidden"
+            className="lg:hidden bg-surface/95 backdrop-blur-xl border-b border-border shadow-[0_8px_24px_-8px_rgba(83,96,250,0.18)] overflow-hidden"
           >
             <div className="px-4 py-3 space-y-0.5">
               {links.map((link) => {
@@ -181,7 +181,7 @@ export const Navbar: React.FC = () => {
                       scrollToSection('kontak')
                     }, 200)
                   }}
-                  className="block w-full text-center px-5 py-2.5 bg-cta text-cta-text text-sm font-semibold rounded-lg cursor-pointer border-none"
+                  className="block w-full text-center px-5 py-2.5 bg-primary-500 text-white text-sm font-semibold rounded-lg hover:bg-primary-600 cursor-pointer border-none transition-colors"
                 >
                   Konsultasi Gratis
                 </button>
