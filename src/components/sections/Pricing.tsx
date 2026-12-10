@@ -11,76 +11,63 @@ export const Pricing: React.FC = () => {
   const plans: PricingPlan[] = [
     {
       name: 'Starter Landing Page',
-      badge: 'Hemat & Cepat',
-      price: 'Rp 299.000',
+      badge: 'PROMO -30%',
+      price: 'Rp 399.000',
       period: '/ project',
-      desc: 'Solusi efisien untuk campaign promosi, peluncuran produk baru, atau profil ringkas bisnis UMKM.',
+      desc: 'Landing page efisien untuk campaign promosi, peluncuran produk, atau profil ringkas bisnis UMKM.',
       features: [
-        '1 Halaman (Single Landing Page)',
-        'Free Cloud Hosting & Subdomain',
-        'Desain Responsif (Mobile & Desktop)',
-        'Tombol WhatsApp Direct',
-        'Optimasi Kecepatan & Core Web Vitals',
-        'Revisi Minor 1x',
-        'Pengerjaan Cepat (1-3 Hari)',
+        '1 halaman landing page',
+        'Free hosting & subdomain',
+        'Tombol WhatsApp direct',
+        'Pengerjaan 1–3 hari',
       ],
       ctaText: 'Pilih Paket Starter',
       ctaLink:
-        'https://wa.me/6281231929833?text=Halo%20Triforion%2C%20saya%20tertarik%20dengan%20Paket%20Starter%20Landing%20Page%20(Rp%20299k).%20Bisa%20konsultasi%20detailnya%3F',
+        'https://wa.me/6281231929833?text=Halo%20Triforion%2C%20saya%20tertarik%20dengan%20Paket%20Starter%20Landing%20Page%20(Rp%20399.000).%20Bisa%20konsultasi%20detailnya%3F',
     },
     {
       name: 'Company Profile',
       badge: 'Paling Populer',
       price: 'Rp 999.000',
       period: '/ project',
-      desc: 'Website resmi multi-halaman untuk memperkuat kredibilitas, branding, dan daya tarik bisnis profesional.',
+      desc: 'Website resmi multi-halaman untuk memperkuat kredibilitas, branding, dan kepercayaan bisnis.',
       highlighted: true,
       features: [
-        'Hingga 5 Halaman Konten Terstruktur',
-        'Free Domain & Cloud Hosting 1 Tahun',
-        'Desain Eksklusif & Interaktif',
-        'SEO On-Page & Schema Markup Ready',
-        'Contact Form & Integrasi Google Maps',
-        'Garansi Pemeliharaan 3 Bulan',
-        'Pengerjaan 5-7 Hari',
+        'Hingga 5 halaman',
+        'Free domain & hosting 1 tahun',
+        'Garansi maintenance 3 bulan',
+        'Pengerjaan 5–7 hari',
       ],
       ctaText: 'Pilih Paket Populer',
       ctaLink:
-        'https://wa.me/6281231929833?text=Halo%20Triforion%2C%20saya%20tertarik%20dengan%20Paket%20Company%20Profile%20(Rp%20999k).%20Bisa%20konsultasi%20detailnya%3F',
+        'https://wa.me/6281231929833?text=Halo%20Triforion%2C%20saya%20tertarik%20dengan%20Paket%20Company%20Profile%20(Rp%20999.000).%20Bisa%20konsultasi%20detailnya%3F',
     },
     {
       name: 'Web App & E-Commerce',
-      badge: 'Bisnis Berkembang',
+      badge: 'PROMO -20%',
       price: 'Rp 2.499.000',
       period: '/ project',
-      desc: 'Platform dinamis dengan manajemen katalog/produk, alur pemesanan, dan panel dashboard admin.',
+      desc: 'Platform dinamis untuk manajemen katalog, produk, pemesanan, dan operasional bisnis.',
       features: [
-        'Sistem Dinamis & Dashboard Admin (CMS)',
-        'Katalog Produk & Alur Pemesanan',
-        'Database Terstruktur & Autentikasi User',
-        'Integrasi WhatsApp Order / Checkout',
-        'Backup Otomatis & Keamanan Data',
-        'Garansi Pemeliharaan 6 Bulan',
-        'Pengerjaan 14-21 Hari',
+        'Dashboard admin (CMS)',
+        'Katalog & alur pemesanan',
+        'Garansi maintenance 6 bulan',
+        'Pengerjaan 14–21 hari',
       ],
       ctaText: 'Pilih Paket Web App',
       ctaLink:
-        'https://wa.me/6281231929833?text=Halo%20Triforion%2C%20saya%20tertarik%20dengan%20Paket%20Web%20App%20%26%20E-Commerce.%20Bisa%20konsultasi%20detailnya%3F',
+        'https://wa.me/6281231929833?text=Halo%20Triforion%2C%20saya%20tertarik%20dengan%20Paket%20Web%20App%20%26%20E-Commerce%20(Rp%202.499.000).%20Bisa%20konsultasi%20detailnya%3F',
     },
     {
       name: 'Custom Enterprise',
       badge: 'Solusi Khusus',
       price: 'Custom',
       period: '/ sesuai spesifikasi',
-      desc: 'Pengembangan arsitektur kustom skala penuh untuk kebutuhan sistem internal kantor atau multi-API.',
+      desc: 'Pengembangan skala penuh untuk kebutuhan sistem internal, otomasi, dan integrasi khusus.',
       features: [
-        'Arsitektur Custom End-to-End',
-        'Integrasi Multi-API & Layanan Cloud',
-        'High Performance & High Concurrency',
-        'Modul Bisnis Kustom sesuai SOP',
-        'Dedicated Project Manager & Tim',
-        'SLA Support Prioritas 1 Tahun',
-        'Training & Dokumentasi Teknis Lengkap',
+        'Arsitektur custom end-to-end',
+        'Integrasi multi-API & cloud',
+        'SLA support prioritas 1 tahun',
       ],
       ctaText: 'Konsultasi Enterprise',
       ctaLink:
@@ -93,9 +80,9 @@ export const Pricing: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           badge="PAKET & HARGA"
-          title="Investasi transparan untuk"
-          highlight="hasil maksimal"
-          description="Pilih paket pengembangan website yang dirancang sesuai kebutuhan skala bisnis Anda. Tanpa biaya tersembunyi."
+          title="Transparan,"
+          highlight="tanpa biaya tersembunyi"
+          description="Pilih paket pengembangan website yang sesuai dengan kebutuhan dan skala bisnis Anda."
         />
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
@@ -144,6 +131,21 @@ export const Pricing: React.FC = () => {
                       </span>
                     )}
                   </div>
+                  {plan.name === 'Starter Landing Page' && (
+                    <p className="mt-1 text-xs text-text-muted">
+                      Harga normal <span className="line-through">Rp 570.000</span>
+                    </p>
+                  )}
+                  {plan.name === 'Company Profile' && (
+                    <p className="mt-1 text-xs text-text-muted">
+                      Harga normal <span className="line-through">Rp 1.998.000</span>
+                    </p>
+                  )}
+                  {plan.name === 'Web App & E-Commerce' && (
+                    <p className="mt-1 text-xs text-text-muted">
+                      Harga normal <span className="line-through">Rp 3.124.000</span>
+                    </p>
+                  )}
                 </div>
 
                 <div className="mt-4 space-y-2">
