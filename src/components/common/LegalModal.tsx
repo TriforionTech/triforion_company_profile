@@ -71,7 +71,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({
                 </span>
                 <h3
                   id="legal-modal-title"
-                  className="text-lg font-bold text-text-primary mt-0.5 tracking-tight"
+                  className="tf-heading text-lg text-text-primary mt-0.5"
                 >
                   Kebijakan Privasi &amp; Syarat Ketentuan
                 </h3>
@@ -120,21 +120,21 @@ export const LegalModal: React.FC<LegalModalProps> = ({
             <div className="p-5 sm:p-6 overflow-y-auto space-y-4 text-xs sm:text-sm text-text-secondary leading-relaxed flex-1">
               {activeTab === 'privacy' ? (
                 <div className="space-y-3">
-                  <h4 className="font-bold text-text-primary text-sm">
+                  <h4 className="tf-heading text-text-primary text-sm">
                     1. Komitmen Pengumpulan Data yang Minimal
                   </h4>
                   <p>
                     Situs ini dibangun dengan prinsip <em>privacy by design</em>. Triforion Technology tidak mengumpulkan data pribadi pengunjung tanpa persetujuan eksplisit. Informasi yang dikirimkan melalui formulir kontak semata-mata digunakan untuk kepentingan korespondensi dan penawaran proyek.
                   </p>
 
-                  <h4 className="font-bold text-text-primary text-sm pt-2">
+                  <h4 className="tf-heading text-text-primary text-sm pt-2">
                     2. Penyimpanan Sisi Klien (Local Storage)
                   </h4>
                   <p>
                     Preferensi tampilan atau sesi disimpan secara lokal di peramban Anda tanpa sinkronisasi ke pelacak pihak ketiga atau penjualan data kepada broker iklan.
                   </p>
 
-                  <h4 className="font-bold text-text-primary text-sm pt-2">
+                  <h4 className="tf-heading text-text-primary text-sm pt-2">
                     3. Keamanan Informasi &amp; Hak Penghapusan
                   </h4>
                   <p>
@@ -143,21 +143,21 @@ export const LegalModal: React.FC<LegalModalProps> = ({
                 </div>
               ) : (
                 <div className="space-y-3">
-                  <h4 className="font-bold text-text-primary text-sm">
+                  <h4 className="tf-heading text-text-primary text-sm">
                     1. Hak Kekayaan Intelektual &amp; Hasil Karya
                   </h4>
                   <p>
                     Seluruh aset kode sumber, desain, dan arsitektur website yang dikembangkan oleh Triforion Technology diserahkan secara sah kepada klien setelah penyelesaian kewajiban kontrak kerja sama.
                   </p>
 
-                  <h4 className="font-bold text-text-primary text-sm pt-2">
+                  <h4 className="tf-heading text-text-primary text-sm pt-2">
                     2. Otentisitas dan Standar Kualitas (Anti-Slop)
                   </h4>
                   <p>
                     Kami berkomitmen menerapkan kode yang bersih, terdokumentasi, dan bebas dari ketergantungan komponen buatan yang tidak teruji (*no decorative slop*). Seluruh solusi dibangun dengan teknologi modern standar industri.
                   </p>
 
-                  <h4 className="font-bold text-text-primary text-sm pt-2">
+                  <h4 className="tf-heading text-text-primary text-sm pt-2">
                     3. Garansi &amp; Dukungan Pemeliharaan
                   </h4>
                   <p>

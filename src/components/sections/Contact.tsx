@@ -45,7 +45,7 @@ export const Contact: React.FC = () => {
             <span className="inline-block px-3 py-1 bg-primary-100 text-primary-700 text-xs font-semibold rounded-full mb-3">
               HUBUNGI KAMI
             </span>
-            <h2 className="text-xl sm:text-2xl lg:text-[2rem] font-extrabold text-text-primary tracking-tight leading-tight">
+            <h2 className="tf-heading text-xl sm:text-2xl lg:text-[2rem] text-text-primary leading-tight">
               Mari diskusikan <span className="gradient-text">project Anda</span>
             </h2>
             <p className="mt-2.5 text-sm sm:text-base text-text-secondary leading-relaxed">

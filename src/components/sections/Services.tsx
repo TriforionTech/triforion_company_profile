@@ -70,7 +70,7 @@ export const Services: React.FC = () => {
                 <div className="w-11 h-11 rounded-xl bg-primary-50 border border-primary-100 flex items-center justify-center mb-4 group-hover:bg-primary-500 group-hover:border-primary-500 transition-all duration-300">
                   <Icon className="w-5 h-5 text-primary-500 group-hover:text-white transition-colors duration-300" />
                 </div>
-                <h3 className="text-base font-bold text-text-primary mb-1.5 tracking-tight">
+                <h3 className="tf-heading text-base text-text-primary mb-1.5">
                   {service.title}
                 </h3>
                 <p className="text-sm text-text-secondary leading-relaxed mb-3.5">

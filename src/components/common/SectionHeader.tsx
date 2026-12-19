@@ -28,7 +28,7 @@ export const SectionHeader: React.FC<SectionHeaderProps> = ({
       <span className="inline-block px-3 py-1 bg-primary-100 text-primary-700 text-xs font-semibold rounded-full mb-3">
         {badge}
       </span>
-      <h2 className="text-xl sm:text-2xl lg:text-[2rem] font-extrabold text-text-primary tracking-tight leading-tight">
+      <h2 className="tf-heading text-xl sm:text-2xl lg:text-[2rem] text-text-primary leading-tight">
         {title} <span className="gradient-text">{highlight}</span>
       </h2>
       {description && (

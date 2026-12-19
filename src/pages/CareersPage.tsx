@@ -90,7 +90,7 @@ export const CareersPage: React.FC = () => {
             <span className="inline-block px-3 py-1 bg-primary-100 text-primary-700 text-xs font-semibold rounded-full mb-3">
               KARIR
             </span>
-            <h1 className="text-xl sm:text-2xl lg:text-[2rem] font-extrabold text-text-primary tracking-tight leading-tight">
+            <h1 className="tf-heading text-xl sm:text-2xl lg:text-[2rem] text-text-primary leading-tight">
               Bergabung dengan <span className="gradient-text">Tim Kami</span>
             </h1>
             <p className="mt-2.5 text-sm sm:text-base text-text-secondary leading-relaxed">
@@ -131,7 +131,7 @@ export const CareersPage: React.FC = () => {
                   <div className="w-11 h-11 rounded-xl bg-primary-50 border border-primary-100 flex items-center justify-center mb-4 group-hover:bg-primary-500 group-hover:border-primary-500 transition-all duration-300">
                     <Icon className="w-5 h-5 text-primary-500 group-hover:text-white transition-colors duration-300" />
                   </div>
-                  <h3 className="text-base font-bold text-text-primary mb-1.5 tracking-tight">
+                  <h3 className="tf-heading text-base text-text-primary mb-1.5">
                     {item.title}
                   </h3>
                   <p className="text-sm text-text-secondary leading-relaxed mb-3.5">
@@ -177,7 +177,7 @@ export const CareersPage: React.FC = () => {
                 <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4 mb-4 pb-4 border-b border-border">
                   <div>
                     <div className="flex items-center gap-3 mb-2">
-                      <h3 className="text-lg sm:text-xl font-bold text-text-primary tracking-tight">
+                      <h3 className="tf-heading text-lg sm:text-xl text-text-primary">
                         {job.title}
                       </h3>
                       <span
@@ -225,7 +225,7 @@ export const CareersPage: React.FC = () => {
                 </p>
 
                 <div className="mb-4">
-                  <h4 className="text-xs font-bold text-text-primary uppercase tracking-wider mb-2.5">
+                  <h4 className="tf-heading text-xs text-text-primary uppercase mb-2.5">
                     Kualifikasi:
                   </h4>
                   <ul className="grid sm:grid-cols-2 gap-2">
@@ -280,7 +280,7 @@ export const CareersPage: React.FC = () => {
             </div>
 
             <div className="relative max-w-2xl mx-auto">
-              <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-white leading-tight tracking-tight">
+              <h2 className="tf-heading text-xl sm:text-2xl lg:text-3xl text-white leading-tight">
                 Tidak menemukan posisi yang cocok?
               </h2>
               <p className="mt-2.5 sm:mt-4 text-primary-100 text-sm sm:text-base leading-relaxed">

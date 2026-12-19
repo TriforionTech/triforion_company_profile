@@ -72,7 +72,7 @@ export const ArticlePage: React.FC = () => {
   if (!article) {
     return (
       <div className="pt-32 pb-20 text-center min-h-[60vh] flex flex-col items-center justify-center">
-        <h1 className="text-2xl font-bold text-text-primary">Artikel tidak ditemukan</h1>
+        <h1 className="tf-heading text-2xl text-text-primary">Artikel tidak ditemukan</h1>
         <p className="mt-2 text-sm text-text-secondary">
           Maaf, artikel yang Anda cari mungkin telah dipindahkan atau dihapus.
         </p>
@@ -123,7 +123,7 @@ export const ArticlePage: React.FC = () => {
             </span>
           </div>
 
-          <h1 className="text-xl sm:text-2xl lg:text-[2rem] font-extrabold text-text-primary tracking-tight leading-tight">
+          <h1 className="tf-heading text-xl sm:text-2xl lg:text-[2rem] text-text-primary leading-tight">
             {article.title}
           </h1>
 
@@ -212,7 +212,7 @@ export const ArticlePage: React.FC = () => {
                 <span className="inline-block px-3 py-1 bg-primary-100 text-primary-700 text-xs font-semibold rounded-full mb-2">
                   REKOMENDASI BACAAN
                 </span>
-                <h2 className="text-xl sm:text-2xl font-bold text-text-primary tracking-tight">
+                <h2 className="tf-heading text-xl sm:text-2xl text-text-primary">
                   Artikel Terkait Lainnya
                 </h2>
               </div>
@@ -257,7 +257,7 @@ export const ArticlePage: React.FC = () => {
                         <span>•</span>
                         <span>{rel.date}</span>
                       </div>
-                      <h3 className="text-base sm:text-lg font-bold text-text-primary group-hover:text-primary-600 transition-colors leading-snug mb-2">
+                      <h3 className="tf-heading text-base sm:text-lg text-text-primary group-hover:text-primary-600 transition-colors leading-snug mb-2">
                         {rel.title}
                       </h3>
                       <p className="text-xs sm:text-sm text-text-secondary line-clamp-2 leading-relaxed">

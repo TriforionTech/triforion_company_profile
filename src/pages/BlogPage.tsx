@@ -31,7 +31,7 @@ export const BlogPage: React.FC = () => {
             <span className="inline-block px-3 py-1 bg-primary-100 text-primary-700 text-xs font-semibold rounded-full mb-3">
               BLOG
             </span>
-            <h1 className="text-xl sm:text-2xl lg:text-[2rem] font-extrabold text-text-primary tracking-tight leading-tight">
+            <h1 className="tf-heading text-xl sm:text-2xl lg:text-[2rem] text-text-primary leading-tight">
               Wawasan &amp; <span className="gradient-text">Inspirasi</span>
             </h1>
             <p className="mt-2.5 text-sm sm:text-base text-text-secondary leading-relaxed">
@@ -99,7 +99,7 @@ export const BlogPage: React.FC = () => {
                         <span>{featuredArticle.date}</span>
                       </div>
 
-                      <h2 className="text-xl sm:text-2xl lg:text-[1.75rem] font-extrabold text-text-primary tracking-tight leading-snug group-hover:text-primary-600 transition-colors mb-3">
+                      <h2 className="tf-heading text-xl sm:text-2xl lg:text-[1.75rem] text-text-primary leading-snug group-hover:text-primary-600 transition-colors mb-3">
                         {featuredArticle.title}
                       </h2>
 
@@ -137,7 +137,7 @@ export const BlogPage: React.FC = () => {
             <span className="inline-block px-3 py-1 bg-primary-100 text-primary-700 text-xs font-semibold rounded-full mb-2">
               ARSIP
             </span>
-            <h2 className="text-xl sm:text-2xl font-bold text-text-primary tracking-tight">
+            <h2 className="tf-heading text-xl sm:text-2xl text-text-primary">
               {otherArticles.length > 0 ? 'Artikel Lainnya' : 'Semua Artikel'}
             </h2>
           </div>
@@ -182,7 +182,7 @@ export const BlogPage: React.FC = () => {
                         <span>{article.date}</span>
                       </div>
 
-                      <h3 className="text-base font-bold text-text-primary tracking-tight leading-snug group-hover:text-primary-600 transition-colors mb-2">
+                      <h3 className="tf-heading text-base text-text-primary leading-snug group-hover:text-primary-600 transition-colors mb-2">
                         {article.title}
                       </h3>
 

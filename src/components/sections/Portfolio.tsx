@@ -176,7 +176,7 @@ export const Portfolio: React.FC = () => {
 
                   <div className="p-5 sm:p-6 pb-0">
                     <div className="flex items-start justify-between gap-2 mb-1">
-                      <h3 className="text-[15px] sm:text-base font-bold text-text-primary tracking-tight leading-snug">
+                      <h3 className="tf-heading text-[15px] sm:text-base text-text-primary leading-snug">
                         {project.title}
                       </h3>
                       <span className="px-2 py-0.5 bg-success/10 text-success text-[11px] sm:text-xs font-semibold rounded-full whitespace-nowrap flex-shrink-0">

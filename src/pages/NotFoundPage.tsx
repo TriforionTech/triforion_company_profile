@@ -12,7 +12,7 @@ export const NotFoundPage: React.FC = () => {
   return (
     <div className="min-h-[70vh] flex flex-col items-center justify-center text-center px-4 py-20">
       <span className="text-6xl font-extrabold gradient-text mb-4">404</span>
-      <h1 className="text-2xl sm:text-3xl font-extrabold text-text-primary tracking-tight mb-2">
+      <h1 className="tf-heading text-2xl sm:text-3xl text-text-primary mb-2">
         Halaman Tidak Ditemukan
       </h1>
       <p className="text-sm sm:text-base text-text-secondary max-w-md mb-8">

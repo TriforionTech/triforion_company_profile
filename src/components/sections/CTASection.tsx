@@ -33,7 +33,7 @@ export const CTASection: React.FC = () => {
             <div className="absolute -bottom-16 -left-16 w-40 sm:w-60 h-40 sm:h-60 bg-white/5 rounded-full" />
           </div>
           <div className="relative text-center max-w-2xl mx-auto">
-            <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-white leading-tight tracking-tight">
+            <h2 className="tf-heading text-xl sm:text-2xl lg:text-3xl text-white leading-tight">
               Siap membawa bisnis Anda ke level berikutnya?
             </h2>
             <p className="mt-2.5 sm:mt-4 text-primary-100 text-sm sm:text-base leading-relaxed">

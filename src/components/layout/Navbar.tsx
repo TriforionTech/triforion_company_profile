@@ -8,6 +8,7 @@ export const Navbar: React.FC = () => {
   const [mobileOpen, setMobileOpen] = useState(false)
   const location = useLocation()
   const navigate = useNavigate()
+  const overHero = location.pathname === '/' && !scrolled
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20)
@@ -66,7 +67,9 @@ export const Navbar: React.FC = () => {
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
           ? 'bg-white/95 backdrop-blur-xl shadow-[0_6px_20px_-6px_rgba(83,96,250,0.18)] border-b border-border'
-          : 'bg-transparent'
+          : overHero
+            ? 'bg-[#0F121B] lg:bg-transparent'
+            : 'bg-transparent'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-14 sm:h-16 lg:h-[72px]">
@@ -79,7 +82,7 @@ export const Navbar: React.FC = () => {
             decoding="async"
             className="w-8 h-8 sm:w-9 sm:h-9 object-contain"
           />
-          <span className="font-bold text-base sm:text-lg text-text-primary tracking-tight">
+          <span className={`font-bold text-base sm:text-lg tracking-tight ${overHero ? 'text-[#F0F2F8]' : 'text-text-primary'}`}>
             Triforion
           </span>
         </Link>
@@ -91,7 +94,11 @@ export const Navbar: React.FC = () => {
                 <button
                   key={link.href + link.label}
                   onClick={() => scrollToSection(link.href)}
-                  className="text-sm font-medium text-text-secondary hover:text-primary-500 transition-colors duration-200 relative after:absolute after:-bottom-1 after:left-0 after:w-0 after:h-[2px] after:bg-primary-500 after:transition-all after:duration-300 hover:after:w-full cursor-pointer bg-transparent border-none p-0"
+                  className={`text-sm font-medium transition-colors duration-200 relative after:absolute after:-bottom-1 after:left-0 after:w-0 after:h-[2px] after:transition-all after:duration-300 hover:after:w-full cursor-pointer bg-transparent border-none p-0 ${
+                    overHero
+                      ? 'text-[#D0D2D9] hover:text-[#A5B3FE] after:bg-[#A5B3FE]'
+                      : 'text-text-secondary hover:text-primary-500 after:bg-primary-500'
+                  }`}
                 >
                   {link.label}
                 </button>
@@ -102,7 +109,11 @@ export const Navbar: React.FC = () => {
                 key={link.href + link.label}
                 to={link.href}
                 onClick={link.href === '/' ? handleHomeClick : undefined}
-                className="text-sm font-medium text-text-secondary hover:text-primary-500 transition-colors duration-200 relative after:absolute after:-bottom-1 after:left-0 after:w-0 after:h-[2px] after:bg-primary-500 after:transition-all after:duration-300 hover:after:w-full"
+                className={`text-sm font-medium transition-colors duration-200 relative after:absolute after:-bottom-1 after:left-0 after:w-0 after:h-[2px] after:transition-all after:duration-300 hover:after:w-full ${
+                  overHero
+                    ? 'text-[#D0D2D9] hover:text-[#A5B3FE] after:bg-[#A5B3FE]'
+                    : 'text-text-secondary hover:text-primary-500 after:bg-primary-500'
+                }`}
               >
                 {link.label}
               </Link>
@@ -122,7 +133,7 @@ export const Navbar: React.FC = () => {
 
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
-          className="lg:hidden p-2.5 text-text-primary bg-transparent border-none cursor-pointer"
+          className={`lg:hidden p-2.5 ${overHero ? 'text-[#F0F2F8]' : 'text-text-primary'} bg-transparent border-none cursor-pointer`}
           aria-label="Toggle menu"
         >
           {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -136,7 +147,11 @@ export const Navbar: React.FC = () => {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.2 }}
-            className="lg:hidden bg-surface/95 backdrop-blur-xl border-b border-border shadow-[0_8px_24px_-8px_rgba(83,96,250,0.18)] overflow-hidden"
+            className={`lg:hidden backdrop-blur-xl border-b shadow-[0_8px_24px_-8px_rgba(83,96,250,0.18)] overflow-hidden ${
+              overHero
+                ? 'bg-[#161923]/95 border-[#272B35]'
+                : 'bg-surface/95 border-border'
+            }`}
           >
             <div className="px-4 py-3 space-y-0.5">
               {links.map((link) => {
@@ -150,7 +165,11 @@ export const Navbar: React.FC = () => {
                           scrollToSection(link.href)
                         }, 200)
                       }}
-                      className="w-full text-left block py-2.5 px-3 text-sm font-medium text-text-secondary hover:text-primary-500 hover:bg-primary-50 rounded-lg transition-colors cursor-pointer bg-transparent border-none"
+                      className={`w-full text-left block py-2.5 px-3 text-sm font-medium rounded-lg transition-colors cursor-pointer bg-transparent border-none ${
+                        overHero
+                          ? 'text-[#D0D2D9] hover:text-[#F0F2F8] hover:bg-[#1B224A]'
+                          : 'text-text-secondary hover:text-primary-500 hover:bg-primary-50'
+                      }`}
                     >
                       {link.label}
                     </button>
@@ -167,7 +186,11 @@ export const Navbar: React.FC = () => {
                         setMobileOpen(false)
                       }
                     }}
-                    className="block py-2.5 px-3 text-sm font-medium text-text-secondary hover:text-primary-500 hover:bg-primary-50 rounded-lg transition-colors"
+                    className={`block py-2.5 px-3 text-sm font-medium rounded-lg transition-colors ${
+                      overHero
+                        ? 'text-[#D0D2D9] hover:text-[#F0F2F8] hover:bg-[#1B224A]'
+                        : 'text-text-secondary hover:text-primary-500 hover:bg-primary-50'
+                    }`}
                   >
                     {link.label}
                   </Link>

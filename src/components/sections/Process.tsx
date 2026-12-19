@@ -53,7 +53,7 @@ export const Process: React.FC = () => {
                 <span className="text-sm font-extrabold gradient-text">{step.num}</span>
               </div>
               <div className="min-w-0">
-                <h3 className="text-sm font-bold text-text-primary tracking-tight">{step.title}</h3>
+                <h3 className="tf-heading text-sm text-text-primary">{step.title}</h3>
                 <p className="text-sm text-text-secondary leading-relaxed mt-0.5">{step.desc}</p>
               </div>
             </motion.div>
@@ -76,7 +76,7 @@ export const Process: React.FC = () => {
                   <span className="text-xl font-extrabold gradient-text">{step.num}</span>
                 </div>
               </div>
-              <h3 className="text-base font-bold text-text-primary mb-1.5 tracking-tight">
+              <h3 className="tf-heading text-base text-text-primary mb-1.5">
                 {step.title}
               </h3>
               <p className="text-sm text-text-secondary leading-relaxed">{step.desc}</p>

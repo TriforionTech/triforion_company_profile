@@ -113,7 +113,7 @@ export const Pricing: React.FC = () => {
                 )}
                 {plan.highlighted && <div className="h-3" />}
 
-                <h3 className="text-base font-bold text-text-primary tracking-tight">
+                <h3 className="tf-heading text-base text-text-primary">
                   {plan.name}
                 </h3>
                 <p className="text-xs text-text-secondary mt-1 min-h-[36px] leading-relaxed">
